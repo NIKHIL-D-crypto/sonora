@@ -26,6 +26,10 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          # Pin the command-line tools instead of relying on the runner's newest release.
+          cmdline-tools-version: "11076708"
+          accept-android-sdk-licenses: true
 
       - name: Install Android platform and build tools
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
