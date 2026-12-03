@@ -1,0 +1,14 @@
+# Gradle / Android Studio
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+
+# Generated packages
+*.apk
+*.aab
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
